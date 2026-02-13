@@ -1,0 +1,192 @@
+{
+    "packages": [
+        {
+            "category": "web",
+            "categoryDisplay": "WEB DEV",
+            "icon": "fa-web",
+            "name": "BASIC SITE",
+            "price": "$100",
+            "priceTerm": "/ one-time",
+            "description": "Perfect for small businesses and personal brands.",
+            "features": [
+                {
+                    "text": "3-5 page responsive website",
+                    "enabled": true
+                },
+                {
+                    "text": "Mobile optimized",
+                    "enabled": true
+                },
+                {
+                    "text": "Speed optimized",
+                    "enabled": true
+                },
+                {
+                    "text": "Basic SEO Structure",
+                    "enabled": true
+                },
+                {
+                    "text": "Data Base Management",
+                    "enabled": false
+                },
+                {
+                    "text": "Basic SEO setup",
+                    "enabled": true
+                },
+                {
+                    "text": "1 month support",
+                    "enabled": true
+                },
+                {
+                    "text": "Animations",
+                    "enabled": false
+                },
+                {
+                    "text": "Custom Admin",
+                    "enabled": false
+                }
+            ],
+            "featured": true,
+            "featuredBadge": "BEST FOR BEGINNING"
+        },
+        {
+            "category": "web",
+            "categoryDisplay": "WEB DEV",
+            "icon": "fa-web",
+            "name": "STANDARD SITE",
+            "price": "$200",
+            "priceTerm": "/ one-time",
+            "description": "Perfect for small to medium level businesses and personal brands.",
+            "features": [
+                {
+                    "text": "4-7 page responsive website",
+                    "enabled": true
+                },
+                {
+                    "text": "Mobile optimized",
+                    "enabled": true
+                },
+                {
+                    "text": "Speed optimized",
+                    "enabled": true
+                },
+                {
+                    "text": "Basic SEO Structure",
+                    "enabled": true
+                },
+                {
+                    "text": "Data Base Management",
+                    "enabled": true
+                },
+                {
+                    "text": "3 month support",
+                    "enabled": true
+                },
+                {
+                    "text": "Animations",
+                    "enabled": false
+                },
+                {
+                    "text": "Custom Admin",
+                    "enabled": false
+                }
+            ],
+            "featured": true,
+            "featuredBadge": "BEST FOR NORMALS"
+        },
+        {
+            "category": "web",
+            "categoryDisplay": "WEB DEV",
+            "icon": "fa-web",
+            "name": "EMERGING BRAND",
+            "price": "$300",
+            "priceTerm": "/ one-time",
+            "description": "Perfect for medium to high level businesses and personal brands.",
+            "features": [
+                {
+                    "text": "5-10 page responsive website",
+                    "enabled": true
+                },
+                {
+                    "text": "Mobile optimized",
+                    "enabled": true
+                },
+                {
+                    "text": "Speed optimized",
+                    "enabled": true
+                },
+                {
+                    "text": "Data Base Management",
+                    "enabled": true
+                },
+                {
+                    "text": "Basic To Medium Level SEO setup",
+                    "enabled": true
+                },
+                {
+                    "text": "5 month support",
+                    "enabled": true
+                },
+                {
+                    "text": "Animations",
+                    "enabled": false
+                },
+                {
+                    "text": "Custom Admin",
+                    "enabled": true
+                }
+            ],
+            "featured": true,
+            "featuredBadge": "BEST FOR STORE MANAGEMENT"
+        },
+        {
+            "category": "web",
+            "categoryDisplay": "WEB DEV",
+            "icon": "fa-web",
+            "name": "BOOST EXISTING HYPE",
+            "price": "$500",
+            "priceTerm": "/ one-time",
+            "description": "Perfect for medium to high level businesses and personal brands.",
+            "features": [
+                {
+                    "text": "8-30+ page responsive website",
+                    "enabled": true
+                },
+                {
+                    "text": "Mobile optimized",
+                    "enabled": true
+                },
+                {
+                    "text": "Speed optimized",
+                    "enabled": true
+                },
+                {
+                    "text": "Data Base Management",
+                    "enabled": true
+                },
+                {
+                    "text": "Medium To High Level SEO setup",
+                    "enabled": true
+                },
+                {
+                    "text": "9 month support",
+                    "enabled": true
+                },
+                {
+                    "text": "Animations",
+                    "enabled": true
+                },
+                {
+                    "text": "Custom Design",
+                    "enabled": true
+                },
+                {
+                    "text": "Custom Admin",
+                    "enabled": true
+                }
+            ],
+            "featured": true,
+            "featuredBadge": "BOOST YOUR HYPE"
+        }
+    ]
+}

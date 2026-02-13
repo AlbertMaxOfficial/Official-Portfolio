@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Max Albert · service packages</title>
+    <!-- fonts & icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Clash+Display:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="packages.css">
+</head>
+
+<body>
+    <div class="noise"></div>
+
+    <div class="container">
+        <!-- navbar -->
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-main">MAX ALBERT</span>
+                <span class="logo-dot">◆</span>
+            </div>
+            <!-- <div class="nav-links">
+                <a href="index.html" class="nav-link">HOME</a>
+                <a href="#packages" class="nav-link">PACKAGES</a>
+                <a href="#web" class="nav-link">WEB</a>
+                <a href="#ecomm" class="nav-link">E-COMM</a>
+                <a href="#books" class="nav-link">BOOKS</a>
+            </div> -->
+        </nav>
+
+        <!-- page header -->
+        <div class="page-header">
+            <h1 class="page-title">SERVICE <span>PACKAGES</span></h1>
+            <p class="page-subtitle">Choose the perfect package for your needs. Easy to understand, easy to scale.</p>
+        </div>
+
+        <!-- filter categories -->
+        <div class="filter-section">
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">ALL PACKAGES</button>
+                <button class="filter-btn" data-filter="web">WEB DEVELOPMENT</button>
+                <button class="filter-btn" data-filter="ecomm">E-COMMERCE</button>
+                <button class="filter-btn" data-filter="books">BOOKS & PDFs</button>
+                <button class="filter-btn" data-filter="branding">BRANDING</button>
+            </div>
+        </div>
+
+        <!-- packages grid - populated by JavaScript -->
+        <div class="packages-section" id="packages">
+            <div class="packages-grid" id="packagesGrid">
+                <!-- Packages will be inserted here by JavaScript -->
+            </div>
+        </div>
+
+        <!-- footer -->
+        <footer class="footer">
+            <p>© 2026 MAX ALBERT — PACKAGES v2.0</p>
+            <a href="#" class="back-to-top" id="backToTop">↑ BACK TO TOP</a>
+        </footer>
+    </div>
+    <script src="packages.js"></script>
+</body>
+
+</html>
